@@ -1,0 +1,606 @@
+{
+ "coverage": {
+  "sample": 50,
+  "linked": 50,
+  "share": 1.0,
+  "link_note_hist": {
+   "correction": 10,
+   "erratum": 12,
+   "retraction": 50,
+   "expression_of_concern": 7,
+   "withdrawal": 2
+  }
+ },
+ "rows": [
+  {
+   "title": "RETRACTED ARTICLE: Pluripotency of mesenchymal stem cells derived from",
+   "year": 2002,
+   "doi": "10.1038/nature00870",
+   "wid": "W2158048826",
+   "cites": 6201,
+   "notice_doi": "10.1038/s41586-024-07653-0",
+   "notice_date": "2024-06-27",
+   "link_note": "kinds=['correction', 'erratum', 'retraction']"
+  },
+  {
+   "title": "Hydroxychloroquine and azithromycin as a treatment of COVID-19: result",
+   "year": 2020,
+   "doi": "10.1016/j.ijantimicag.2020.105949",
+   "wid": "W3010930696",
+   "cites": 5642,
+   "notice_doi": "10.1016/j.ijantimicag.2024.107416",
+   "notice_date": "2025-01-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Primary Prevention of Cardiovascular Disease with a Mediter",
+   "year": 2013,
+   "doi": "10.1056/nejmoa1200303",
+   "wid": "W2166000498",
+   "cites": 5090,
+   "notice_doi": "10.1056/nejmc1806491",
+   "notice_date": "2018-06-21",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: 6-month consequences of COVID-19 in patients discharged fro",
+   "year": 2021,
+   "doi": "10.1016/s0140-6736(20)32656-8",
+   "wid": "W3120387768",
+   "cites": 5026,
+   "notice_doi": "10.1016/s0140-6736(23)01175-3",
+   "notice_date": "2023-06-01",
+   "link_note": "kinds=['expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "Retracted: Predictive Validity of a Medication Adherence Measure in an",
+   "year": 2008,
+   "doi": "10.1111/j.1751-7176.2008.07572.x",
+   "wid": "W1966242613",
+   "cites": 3988,
+   "notice_doi": "10.1111/jch.14718",
+   "notice_date": "2023-09-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, a",
+   "year": 1998,
+   "doi": "10.1016/s0140-6736(97)11096-0",
+   "wid": "W2117847125",
+   "cites": 3542,
+   "notice_doi": "10.1016/s0140-6736(10)60175-4",
+   "notice_date": "2010-02-01",
+   "link_note": "kinds=['correction', 'retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: A specific amyloid-\u03b2 protein assembly in the brain ",
+   "year": 2006,
+   "doi": "10.1038/nature04533",
+   "wid": "W2075481535",
+   "cites": 3113,
+   "notice_doi": "10.1038/s41586-024-07691-8",
+   "notice_date": "2024-07-04",
+   "link_note": "kinds=['expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: MicroRNA signatures of tumor-derived exosomes as diagnostic",
+   "year": 2008,
+   "doi": "10.1016/j.ygyno.2008.04.033",
+   "wid": "W2035844407",
+   "cites": 2577,
+   "notice_doi": "10.1016/j.ygyno.2023.06.002",
+   "notice_date": "2023-08-01",
+   "link_note": "kinds=['correction', 'erratum', 'retraction']"
+  },
+  {
+   "title": "A Comprehensive Review on Metabolic Syndrome",
+   "year": 2014,
+   "doi": "10.1155/2014/943162",
+   "wid": "W2144590229",
+   "cites": 2415,
+   "notice_doi": "10.1155/2019/4301528",
+   "notice_date": "2019-03-06",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: The renewable energy role in the global energy Transformati",
+   "year": 2024,
+   "doi": "10.1016/j.ref.2024.100545",
+   "wid": "W4391247352",
+   "cites": 2176,
+   "notice_doi": "10.1016/j.ref.2024.100545",
+   "notice_date": "2024-03-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "Visfatin: A Protein Secreted by Visceral Fat That Mimics the Effects o",
+   "year": 2004,
+   "doi": "10.1126/science.1097243",
+   "wid": "W2135110328",
+   "cites": 2145,
+   "notice_doi": "10.1126/science.318.5850.565b",
+   "notice_date": "2007-10-26",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Retracted: An enhanced transient expression system in plants based on ",
+   "year": 2003,
+   "doi": "10.1046/j.1365-313x.2003.01676.x",
+   "wid": "W2108733083",
+   "cites": 2061,
+   "notice_doi": "10.1111/tpj.13066",
+   "notice_date": "2015-11-01",
+   "link_note": "kinds=['correction', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Recent progress in processing and properties of ZnO",
+   "year": 2004,
+   "doi": "10.1016/j.pmatsci.2004.04.001",
+   "wid": "W2087388196",
+   "cites": 1898,
+   "notice_doi": "10.1016/j.pmatsci.2020.100669",
+   "notice_date": "2021-02-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "Retracted: Characterization of enhanced antibacterial effects of novel",
+   "year": 2007,
+   "doi": "10.1088/0957-4484/18/22/225103",
+   "wid": "W2124536696",
+   "cites": 1733,
+   "notice_doi": "10.1088/1361-6528/acc645",
+   "notice_date": "2023-06-18",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Mitochondrial Autophagy Is an HIF-1-dependent Adaptive Metabolic Respo",
+   "year": 2008,
+   "doi": "10.1074/jbc.m800102200",
+   "wid": "W1965827991",
+   "cites": 1732,
+   "notice_doi": "10.1016/j.jbc.2023.105125",
+   "notice_date": "2023-08-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "Nanomaterial by Sol\u2010Gel Method: Synthesis and Application",
+   "year": 2021,
+   "doi": "10.1155/2021/5102014",
+   "wid": "W4200470043",
+   "cites": 1711,
+   "notice_doi": "10.1155/amse/9830139",
+   "notice_date": "2025-01-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: A universal principle for a rational design of sing",
+   "year": 2018,
+   "doi": "10.1038/s41929-018-0063-z",
+   "wid": "W2801820474",
+   "cites": 1612,
+   "notice_doi": "10.1038/s41929-024-01125-4",
+   "notice_date": "2024-02-27",
+   "link_note": "kinds=['correction', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Procrastination, Deadlines, and Performance: Self-Control b",
+   "year": 2002,
+   "doi": "10.1111/1467-9280.00441",
+   "wid": "W2107406322",
+   "cites": 1601,
+   "notice_doi": "10.1177/09567976261488042",
+   "notice_date": "2026-09-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Clinical transplantation of a tissue-engineered airway",
+   "year": 2008,
+   "doi": "10.1016/s0140-6736(08)61598-6",
+   "wid": "W2116397695",
+   "cites": 1582,
+   "notice_doi": "10.1016/s0140-6736(23)02341-3",
+   "notice_date": "2023-10-01",
+   "link_note": "kinds=['correction', 'expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Cryptocurrencies as a financial asset: A systematic analysi",
+   "year": 2018,
+   "doi": "10.1016/j.irfa.2018.09.003",
+   "wid": "W2799345028",
+   "cites": 1530,
+   "notice_doi": "10.1016/j.irfa.2018.09.003",
+   "notice_date": "2019-03-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Cardiovascular Disease, Drug Therapy, and Mortality in Covi",
+   "year": 2020,
+   "doi": "10.1056/nejmoa2007621",
+   "wid": "W3023826646",
+   "cites": 1489,
+   "notice_doi": "10.1056/nejmc2021225",
+   "notice_date": "2020-06-25",
+   "link_note": "kinds=['expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "Experimental Treatment with Favipiravir for COVID-19: An Open-Label Co",
+   "year": 2020,
+   "doi": "10.1016/j.eng.2020.03.007",
+   "wid": "W3012455685",
+   "cites": 1475,
+   "notice_doi": "10.1016/j.eng.2020.03.007",
+   "notice_date": "2020-10-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Lysyl oxidase is essential for hypoxia-induced metastasis",
+   "year": 2006,
+   "doi": "10.1038/nature04695",
+   "wid": "W2033363278",
+   "cites": 1473,
+   "notice_doi": "10.1038/s41586-020-2112-4",
+   "notice_date": "2020-03-19",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: Artificial intelligence in disease diagnosis: a sys",
+   "year": 2022,
+   "doi": "10.1007/s12652-021-03612-z",
+   "wid": "W4205941964",
+   "cites": 1402,
+   "notice_doi": "10.1007/s12652-026-05063-w",
+   "notice_date": "2026-05-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Cardiac stem cells in patients with ischaemic cardiomyopath",
+   "year": 2011,
+   "doi": "10.1016/s0140-6736(11)61590-0",
+   "wid": "W2132735690",
+   "cites": 1393,
+   "notice_doi": "10.1016/s0140-6736(19)30542-2",
+   "notice_date": "2019-03-01",
+   "link_note": "kinds=['erratum', 'expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "Sample size estimation and power analysis for clinical research studie",
+   "year": 2012,
+   "doi": "10.4103/0974-1208.97779",
+   "wid": "W2038287973",
+   "cites": 1356,
+   "notice_doi": "10.4103/0974-1208.165154",
+   "notice_date": "2015-07-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: DCs induce CD40-independent immunoglobulin class sw",
+   "year": 2002,
+   "doi": "10.1038/ni829",
+   "wid": "W2136590857",
+   "cites": 1356,
+   "notice_doi": "10.1038/ni829",
+   "notice_date": "2002-09-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: Parkin and PINK1 mitigate STING-induced inflammatio",
+   "year": 2018,
+   "doi": "10.1038/s41586-018-0448-9",
+   "wid": "W2887997888",
+   "cites": 1346,
+   "notice_doi": "10.1038/s41586-018-0448-9",
+   "notice_date": "2018-09-13",
+   "link_note": "kinds=['expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "An overview of randomization techniques: An unbiased assessment of out",
+   "year": 2011,
+   "doi": "10.4103/0974-1208.82352",
+   "wid": "W2058834052",
+   "cites": 1291,
+   "notice_doi": "10.4103/0974-1208.170593",
+   "notice_date": "2023-01-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Purification and ex vivo expansion of postnatal human marrow mesoderma",
+   "year": 2001,
+   "doi": "10.1182/blood.v98.9.2615",
+   "wid": "W1970590929",
+   "cites": 1290,
+   "notice_doi": "10.1182/blood-2008-10-186288",
+   "notice_date": "2009-03-05",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Interventions for treating obesity in children",
+   "year": 2009,
+   "doi": "10.1002/14651858.cd001872.pub2",
+   "wid": "W2119057053",
+   "cites": 1275,
+   "notice_doi": "10.1002/14651858.cd001872.pub3",
+   "notice_date": "2019-03-07",
+   "link_note": "kinds=['retraction', 'withdrawal']"
+  },
+  {
+   "title": "RETRACTED: Biological pretreatment of lignocellulosic biomass \u2013 An ove",
+   "year": 2015,
+   "doi": "10.1016/j.biortech.2015.08.030",
+   "wid": "W1122866445",
+   "cites": 1245,
+   "notice_doi": "10.1016/j.biortech.2024.131599",
+   "notice_date": "2024-12-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "Absorptive Capacity, Environmental Turbulence, and the Complementarity",
+   "year": 2009,
+   "doi": "10.5465/amj.2009.43670902",
+   "wid": "W1966318685",
+   "cites": 1241,
+   "notice_doi": "10.5465/amj.2013.3001",
+   "notice_date": "2013-12-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Apoptosis and Molecular Targeting Therapy in Cancer",
+   "year": 2014,
+   "doi": "10.1155/2014/150845",
+   "wid": "W2096306846",
+   "cites": 1237,
+   "notice_doi": "10.1155/2020/2451249",
+   "notice_date": "2020-01-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Association Between Physician Burnout and Patient Safety, P",
+   "year": 2018,
+   "doi": "10.1001/jamainternmed.2018.3713",
+   "wid": "W2890075492",
+   "cites": 1231,
+   "notice_doi": "10.1001/jamainternmed.2020.1755",
+   "notice_date": "2020-07-01",
+   "link_note": "kinds=['correction', 'retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: APP binds DR6 to trigger axon pruning and neuron de",
+   "year": 2009,
+   "doi": "10.1038/nature07767",
+   "wid": "W2045855955",
+   "cites": 1211,
+   "notice_doi": "10.1038/s41586-023-06943-3",
+   "notice_date": "2024-01-04",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Spontaneous Human Adult Stem Cell Transformation",
+   "year": 2005,
+   "doi": "10.1158/0008-5472.can-04-4194",
+   "wid": "W2150110701",
+   "cites": 1208,
+   "notice_doi": "10.1158/0008-5472.can-10-2451",
+   "notice_date": "2010-08-15",
+   "link_note": "kinds=['correction', 'retraction']"
+  },
+  {
+   "title": "Carbon Nanotubes Are Able To Penetrate Plant Seed Coat and Dramaticall",
+   "year": 2009,
+   "doi": "10.1021/nn900887m",
+   "wid": "W2171694875",
+   "cites": 1207,
+   "notice_doi": "10.1021/nn302965w",
+   "notice_date": "2012-08-28",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: TREEFINDER: a powerful graphical analysis environme",
+   "year": 2004,
+   "doi": "10.1186/1471-2148-4-18",
+   "wid": "W1633681515",
+   "cites": 1198,
+   "notice_doi": "10.1186/s12862-015-0513-z",
+   "notice_date": "2015-12-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Retracted: Viral pathogenicity determinants are suppressors of transge",
+   "year": 1998,
+   "doi": "10.1093/emboj/17.22.6739",
+   "wid": "W2963673177",
+   "cites": 1198,
+   "notice_doi": "10.15252/embj.201570030",
+   "notice_date": "2015-10-14",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Sources, effects and present perspectives of heavy metals c",
+   "year": 2024,
+   "doi": "10.1016/j.heliyon.2024.e28357",
+   "wid": "W4393204259",
+   "cites": 1186,
+   "notice_doi": "10.1016/j.heliyon.2024.e28357",
+   "notice_date": "2024-04-01",
+   "link_note": "kinds=['erratum', 'retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: The Nature of Creativity",
+   "year": 2006,
+   "doi": "10.1207/s15326934crj1801_10",
+   "wid": "W2151119690",
+   "cites": 1186,
+   "notice_doi": "10.1080/10400419.2019.1647690",
+   "notice_date": "2020-04-02",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Avacopan for the Treatment of ANCA-Associated Vasculitis",
+   "year": 2021,
+   "doi": "10.1056/nejmoa2023386",
+   "wid": "W3131777419",
+   "cites": 1157,
+   "notice_doi": "10.1056/nejme2608684",
+   "notice_date": "2026-06-29",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: A mathematical model explains saturating axon guidance resp",
+   "year": 2016,
+   "doi": "10.7554/elife.12248",
+   "wid": "W2288271511",
+   "cites": 1134,
+   "notice_doi": "10.7554/elife.37048",
+   "notice_date": "2018-04-12",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "Selective killing of cancer cells by a small molecule targeting the st",
+   "year": 2011,
+   "doi": "10.1038/nature10167",
+   "wid": "W2010023860",
+   "cites": 1101,
+   "notice_doi": "10.1038/s41586-018-0284-y",
+   "notice_date": "2018-09-01",
+   "link_note": "kinds=['correction', 'erratum', 'retraction']"
+  },
+  {
+   "title": "RETRACTED: Safety Evaluation and Risk Assessment of the Herbicide Roun",
+   "year": 2000,
+   "doi": "10.1006/rtph.1999.1371",
+   "wid": "W2163656090",
+   "cites": 1101,
+   "notice_doi": "10.1006/rtph.1999.1371",
+   "notice_date": "2000-04-01",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: Microbiome analyses of blood and tissues suggest ca",
+   "year": 2020,
+   "doi": "10.1038/s41586-020-2095-1",
+   "wid": "W3010810358",
+   "cites": 1079,
+   "notice_doi": "10.1038/s41586-024-07656-x",
+   "notice_date": "2024-07-18",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED ARTICLE: Culture of previously uncultured members of the hum",
+   "year": 2016,
+   "doi": "10.1038/nmicrobiol.2016.203",
+   "wid": "W2549670165",
+   "cites": 1066,
+   "notice_doi": "10.1038/s41564-024-01894-5",
+   "notice_date": "2024-11-22",
+   "link_note": "kinds=['retraction']"
+  },
+  {
+   "title": "RETRACTED: Hydroxychloroquine or chloroquine with or without a macroli",
+   "year": 2020,
+   "doi": "10.1016/s0140-6736(20)31180-6",
+   "wid": "W3027680906",
+   "cites": 1049,
+   "notice_doi": "10.1016/s0140-6736(20)31324-6",
+   "notice_date": "2020-06-01",
+   "link_note": "kinds=['correction', 'erratum', 'expression_of_concern', 'retraction']"
+  },
+  {
+   "title": "Group based training for self-management strategies in people with typ",
+   "year": 2005,
+   "doi": "10.1002/14651858.cd003417.pub2",
+   "wid": "W2108527237",
+   "cites": 1023,
+   "notice_doi": "10.1002/14651858.cd003417.pub3",
+   "notice_date": "2015-06-30",
+   "link_note": "kinds=['retraction', 'withdrawal']"
+  }
+ ],
+ "curve": [
+  {
+   "doi": "10.1038/nature00870",
+   "notice": "10.1038/s41586-024-07653-0",
+   "notice_date": "2024-06-27",
+   "pre": 5897,
+   "post": 57,
+   "post_after_grace": 22,
+   "pre_per_year": 262.25,
+   "post_per_year": 23.5,
+   "post_share": 0.01
+  },
+  {
+   "doi": "10.1016/j.ijantimicag.2020.105949",
+   "notice": "10.1016/j.ijantimicag.2024.107416",
+   "notice_date": "2025-01-01",
+   "pre": 5366,
+   "post": 110,
+   "post_after_grace": 37,
+   "pre_per_year": 1072.76,
+   "post_per_year": 57.56,
+   "post_share": 0.02
+  },
+  {
+   "doi": "10.1056/nejmoa1200303",
+   "notice": "10.1056/nejmc1806491",
+   "notice_date": "2018-06-21",
+   "pre": 2829,
+   "post": 1993,
+   "post_after_grace": 1547,
+   "pre_per_year": 517.42,
+   "post_per_year": 236.04,
+   "post_share": 0.413
+  },
+  {
+   "doi": "10.1016/s0140-6736(20)32656-8",
+   "notice": "10.1016/s0140-6736(23)01175-3",
+   "notice_date": "2023-06-01",
+   "pre": 3041,
+   "post": 1562,
+   "post_after_grace": 705,
+   "pre_per_year": 1260.76,
+   "post_per_year": 446.42,
+   "post_share": 0.339
+  },
+  {
+   "doi": "10.1111/j.1751-7176.2008.07572.x",
+   "notice": "10.1111/jch.14718",
+   "notice_date": "2023-09-01",
+   "pre": 2909,
+   "post": 867,
+   "post_after_grace": 627,
+   "pre_per_year": 185.69,
+   "post_per_year": 267.01,
+   "post_share": 0.23
+  },
+  {
+   "doi": "10.1016/s0140-6736(97)11096-0",
+   "notice": "10.1016/s0140-6736(10)60175-4",
+   "notice_date": "2010-02-01",
+   "pre": 939,
+   "post": 2346,
+   "post_after_grace": 2223,
+   "pre_per_year": 77.7,
+   "post_per_year": 139.42,
+   "post_share": 0.714
+  },
+  {
+   "doi": "10.1038/nature04533",
+   "notice": "10.1038/s41586-024-07691-8",
+   "notice_date": "2024-07-04",
+   "pre": 2913,
+   "post": 85,
+   "post_after_grace": 39,
+   "pre_per_year": 157.42,
+   "post_per_year": 35.32,
+   "post_share": 0.028
+  },
+  {
+   "doi": "10.1016/j.ygyno.2008.04.033",
+   "notice": "10.1016/j.ygyno.2023.06.002",
+   "notice_date": "2023-08-01",
+   "pre": 2333,
+   "post": 133,
+   "post_after_grace": 50,
+   "pre_per_year": 149.73,
+   "post_per_year": 39.92,
+   "post_share": 0.054
+  }
+ ]
+}
