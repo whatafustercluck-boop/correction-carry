@@ -1,0 +1,432 @@
+{
+ "buckets": {
+  "acknowledged": 15,
+  "cited_without_ack": 6,
+  "no_fulltext": 18,
+  "no_reference_found": 1,
+  "fetch_error": 0
+ },
+ "detail": [
+  {
+   "pmcid": "PMC7117034",
+   "title": "Systematic Literature Review on the Spread of Health-related",
+   "year": "2019-09-18",
+   "cites": 2226,
+   "ref_ids": [
+    "bib106"
+   ],
+   "n_cite_sents": 6,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3602084",
+   "title": "Are healthcare workers\u2019 intentions to vaccinate related to t",
+   "year": "2013-02-19",
+   "cites": 1903,
+   "ref_ids": [
+    "B48"
+   ],
+   "n_cite_sents": 4,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC3479492",
+   "title": "Misconduct accounts for the majority of retracted scientific",
+   "year": "2012-10-01",
+   "cites": 1391,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC4024226",
+   "title": "The contribution of vaccination to global health: past, pres",
+   "year": "2014-06-19",
+   "cites": 1200,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC3513682",
+   "title": "Autism risk factors: genes, environment, and gene-environmen",
+   "year": "2012-09-30",
+   "cites": 1007,
+   "ref_ids": [
+    "ref79"
+   ],
+   "n_cite_sents": 6,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC6420889",
+   "title": "The contribution of environmental exposure to the etiology o",
+   "year": "2018-12-20",
+   "cites": 664,
+   "bucket": "no_fulltext",
+   "why": "The read operation timed out"
+  },
+  {
+   "pmcid": "PMC3168666",
+   "title": "Evidence-based clinical guidelines for immigrants and refuge",
+   "year": "2010-06-07",
+   "cites": 629,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC6122668",
+   "title": "The Anti-vaccination Movement: A Regression in Modern Medici",
+   "year": "2018-07-03",
+   "cites": 617,
+   "ref_ids": [
+    "REF14",
+    "REF19",
+    "REF22",
+    "REF27"
+   ],
+   "n_cite_sents": 12,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3187237",
+   "title": "Retracted Science and the Retraction Index",
+   "year": "2011-08-09",
+   "cites": 472,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC4547299",
+   "title": "Countering antivaccination attitudes",
+   "year": "2015-08-03",
+   "cites": 414,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC9612044",
+   "title": "Vaccine Hesitancy: Contemporary Issues and Historical Backgr",
+   "year": "2022-09-22",
+   "cites": 401,
+   "ref_ids": [
+    "B42-vaccines-10-01595",
+    "B47-vaccines-10-01595",
+    "B50-vaccines-10-01595",
+    "B54-vaccines-10-01595"
+   ],
+   "n_cite_sents": 15,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3136032",
+   "title": "The MMR vaccine and autism: Sensation, refutation, retractio",
+   "year": "2011-04-01",
+   "cites": 400,
+   "ref_ids": [
+    "ref1",
+    "ref10",
+    "ref15",
+    "ref8"
+   ],
+   "n_cite_sents": 13,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC5773354",
+   "title": "Gastrointestinal symptoms in autism spectrum disorder: A rev",
+   "year": "2017-08-30",
+   "cites": 367,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC10250563",
+   "title": "A Call to Action on Assessing and Mitigating Bias in Artific",
+   "year": "2022-12-09",
+   "cites": 362,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC6458016",
+   "title": "Vaccines for measles, mumps and rubella in children",
+   "year": "2012-02-15",
+   "cites": 349,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC2931781",
+   "title": "Autism spectrum disorders",
+   "year": "2010-07-01",
+   "cites": 336,
+   "ref_ids": [
+    "CIT22"
+   ],
+   "n_cite_sents": 2,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC7090020",
+   "title": "Vaccine Safety: Myths and Misinformation",
+   "year": "2020-03-17",
+   "cites": 322,
+   "ref_ids": [
+    "B43"
+   ],
+   "n_cite_sents": 5,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3906278",
+   "title": "The rise (and fall?) of parental vaccine hesitancy",
+   "year": "2013-08-08",
+   "cites": 316,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC3906284",
+   "title": "Story and science: How providers and parents can utilize sto",
+   "year": "2013-08-08",
+   "cites": 310,
+   "bucket": "no_fulltext",
+   "why": "The read operation timed out"
+  },
+  {
+   "pmcid": "PMC8793917",
+   "title": "Medical and Health-Related Misinformation on Social Media: B",
+   "year": "2022-01-25",
+   "cites": 257,
+   "ref_ids": [
+    "ref10",
+    "ref11",
+    "ref12",
+    "ref13"
+   ],
+   "n_cite_sents": 5,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3917235",
+   "title": "Negativity towards negative results: a discussion of the dis",
+   "year": "2014-02-01",
+   "cites": 246,
+   "ref_ids": [
+    "b17-0070171"
+   ],
+   "n_cite_sents": 4,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC3808754",
+   "title": "Prevalence and incidence rates of autism in the UK: time tre",
+   "year": "2013-10-16",
+   "cites": 238,
+   "ref_ids": [
+    "R33"
+   ],
+   "n_cite_sents": 3,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC4132287",
+   "title": "Financial costs and personal consequences of research miscon",
+   "year": "2014-08-14",
+   "cites": 236,
+   "ref_ids": [
+    "bib35"
+   ],
+   "n_cite_sents": 3,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC7169657",
+   "title": "Vaccines for measles, mumps, rubella, and varicella in child",
+   "year": "2020-04-20",
+   "cites": 235,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC9463525",
+   "title": "Algorithmic fairness in computational medicine",
+   "year": "2022-09-06",
+   "cites": 234,
+   "ref_ids": [],
+   "bucket": "no_reference_found"
+  },
+  {
+   "pmcid": "PMC8136408",
+   "title": "Tweet Topics and Sentiments Relating to COVID-19 Vaccination",
+   "year": "2021-05-19",
+   "cites": 222,
+   "ref_ids": [
+    "ref25",
+    "ref32"
+   ],
+   "n_cite_sents": 2,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC5933943",
+   "title": "Eventos adversos de vacinas e as consequ\u00eancias da n\u00e3o vacina",
+   "year": "2018-04-05",
+   "cites": 222,
+   "bucket": "no_fulltext",
+   "why": "The read operation timed out"
+  },
+  {
+   "pmcid": "PMC8012526",
+   "title": "Addressing Parental Vaccine Hesitancy and Other Barriers to ",
+   "year": "2021-03-18",
+   "cites": 207,
+   "ref_ids": [
+    "B27",
+    "B28"
+   ],
+   "n_cite_sents": 6,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC6768751",
+   "title": "The MMR Vaccine and Autism",
+   "year": "2019-04-15",
+   "cites": 202,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC5139056",
+   "title": "Conflicting health information: a critical research need",
+   "year": "2015-12-28",
+   "cites": 200,
+   "ref_ids": [
+    "hex12438-bib-0038"
+   ],
+   "n_cite_sents": 4,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC8677503",
+   "title": "The global burden of vaccine-preventable infectious diseases",
+   "year": "2021-09-01",
+   "cites": 166,
+   "bucket": "no_fulltext",
+   "why": "The read operation timed out"
+  },
+  {
+   "pmcid": "PMC5027704",
+   "title": "Vaccine hesitancy: More than a movement",
+   "year": "2016-06-04",
+   "cites": 160,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC5996113",
+   "title": "Fake News or Weak Science? Visibility and Characterization o",
+   "year": "2018-06-05",
+   "cites": 156,
+   "ref_ids": [
+    "B1",
+    "B2",
+    "B29"
+   ],
+   "n_cite_sents": 13,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC4468570",
+   "title": "Vaccination Persuasion Online: A Qualitative Study of Two Pr",
+   "year": "2015-05-29",
+   "cites": 151,
+   "ref_ids": [
+    "ref41",
+    "ref43"
+   ],
+   "n_cite_sents": 3,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC3005733",
+   "title": "Classical peer review: an empty gun",
+   "year": "2010-12-01",
+   "cites": 151,
+   "ref_ids": [
+    "B7"
+   ],
+   "n_cite_sents": 2,
+   "ack": false,
+   "bucket": "cited_without_ack"
+  },
+  {
+   "pmcid": "PMC10946219",
+   "title": "A Review of the Resurgence of Measles, a Vaccine-Preventable",
+   "year": "2024-03-13",
+   "cites": 148,
+   "ref_ids": [
+    "b35-medscimonit-30-e944436"
+   ],
+   "n_cite_sents": 2,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC5789217",
+   "title": "Vaccination as a cause of autism\u2014myths and controversies",
+   "year": "2017-12-31",
+   "cites": 147,
+   "ref_ids": [
+    "ref6"
+   ],
+   "n_cite_sents": 12,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC7832016",
+   "title": "Preferences for a COVID-19 vaccine in Australia",
+   "year": "2020-12-16",
+   "cites": 141,
+   "ref_ids": [
+    "b0200"
+   ],
+   "n_cite_sents": 3,
+   "ack": true,
+   "bucket": "acknowledged"
+  },
+  {
+   "pmcid": "PMC8607336",
+   "title": "Vaccines for measles, mumps, rubella, and varicella in child",
+   "year": "2021-11-22",
+   "cites": 135,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  },
+  {
+   "pmcid": "PMC2937520",
+   "title": "Microbe Hunting",
+   "year": "2010-08-30",
+   "cites": 131,
+   "bucket": "no_fulltext",
+   "why": "HTTP Error 500: "
+  }
+ ]
+}
